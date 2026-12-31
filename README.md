@@ -39,7 +39,7 @@ Built around the esports experience, TOURNaX focuses on competitive matches, tou
 
 Explore TOURNaX:
 
-👉 https://tournaxapp.netlify.app
+👉 https://tournaxapp.ai.studio
 
 ## 📌 Project Status
 
