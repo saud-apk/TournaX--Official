@@ -4,7 +4,7 @@
 
 TOURNaX is a Free Fire tournament platform concept designed to bring competitive gaming experiences to players through organized esports tournaments.
 
-🌐 **Live Landing Page:** [tournaxapp.ai.studio](https://tournaxapp.ai.studio)
+🌐 **Live Landing Page:** [tournax.ai.studio](https://tournax.ai.studio)
 
 ---
 
@@ -39,7 +39,7 @@ Built around the esports experience, TOURNaX focuses on competitive matches, tou
 
 Explore TOURNaX:
 
-👉 https://tournaxapp.ai.studio
+👉 https://tournax.ai.studio
 
 ## 📌 Project Status
 
